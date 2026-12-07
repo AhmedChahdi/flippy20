@@ -8,7 +8,7 @@ max_buy_price_eur: 150          # ignore anything pricier (keeps risk low)
 max_new_listings_per_run: 15    # cap AI calls per run (free-tier daily limits)
 resale_fee_pct: 0.13            # eBay-ish fees + payment costs when you resell
 shipping_cost_eur: 8            # average cost to ship it to your buyer
-dry_run: false                  # true = print alerts instead of sending to Telegram
+dry_run: true                  # true = print alerts instead of sending to Telegram
 
 # ---- Niche searches (start with ONE niche, expand later) ----
 searches:
